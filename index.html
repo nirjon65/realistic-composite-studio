@@ -70,9 +70,6 @@
       </nav>
 
       <div class="flex items-center gap-2 shrink-0">
-        <button id="open-admin-btn" type="button" class="px-3 py-2 text-xs sm:text-sm font-medium text-muted hover:text-ink border border-border rounded-md hover:bg-surface transition" title="Edit website content locally">
-          Admin Editor
-        </button>
         <a id="nav-fiverr-cta" href="https://www.fiverr.com/nirjon65" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-white bg-brand hover:bg-brand-hover rounded-md transition">
           Order on Fiverr
           <span aria-hidden="true">→</span>
@@ -872,7 +869,6 @@
         vis.innerHTML = `<div class="w-full h-full flex flex-col items-center justify-center p-6 text-center text-white" style="background: linear-gradient(135deg, ${escapeHtml(p.accent || '#1DBF73')} 0%, #222325 100%);">
           <div class="text-xs uppercase tracking-widest opacity-80 mb-2">Portfolio Case Study</div>
           <div class="text-2xl font-bold max-w-md">${escapeHtml(p.title)}</div>
-          <div class="text-xs opacity-75 mt-3">Tip: Upload your own Before/After image URL inside Admin Editor → Portfolio</div>
         </div>`;
       }
       document.getElementById('lightbox-modal').classList.remove('hidden');
@@ -1018,7 +1014,7 @@
     }
 
     // Admin Editor Modal
-    document.getElementById('open-admin-btn').addEventListener('click', () => {
+    document.getElementById('open-admin-btn')?.addEventListener('click', () => {
       document.getElementById('admin-modal').classList.remove('hidden');
       renderAdminBody();
     });
